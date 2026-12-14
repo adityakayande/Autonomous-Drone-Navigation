@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "communication-aware-uav-swarm"
+version = "0.1.0"
+description = "Simulation-first shared-policy MARL for communication-constrained cooperative UAV navigation"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "torch>=2.2", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+include = ["uav_swarm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
